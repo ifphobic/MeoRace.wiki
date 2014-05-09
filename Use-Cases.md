@@ -1,0 +1,7 @@
+# Use Cases
+
+## Configure Race
+* manage race
+* manage checkpoint
+* manage assignements
+** manage deliveries
