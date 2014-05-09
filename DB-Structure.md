@@ -1,6 +1,4 @@
 # DB Structure
 
 ## Racer
-RacerId
-***
-Number
+RacerId | Number | PK
