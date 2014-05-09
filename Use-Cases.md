@@ -4,4 +4,4 @@
 * manage race
 * manage checkpoint
 * manage assignements
-** manage deliveries
+  * manage deliveries
