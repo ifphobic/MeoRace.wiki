@@ -8,6 +8,8 @@ name | Varchar(255) |
 status | Enum(open, closed)
 
 ## Modules
+ Column | Type | Constraints
+--- | --- | ---
 raceFk | Number | FK Race
 module | Varchar(255)
 order | Number | 
@@ -23,6 +25,7 @@ name | Varchar(255) |
 city | Varchar(255) |
 country | Varchar(255) |
 email | Varchar(255) |
+status | Enum(active|passive)
 
 ## Checkpoint
 Column | Type | Constraints
