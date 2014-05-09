@@ -1,2 +1,0 @@
-# Design
-[Page](Page)
