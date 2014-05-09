@@ -1,8 +1,7 @@
 # DB Structure
 
 ## Racer
+Column | Type | Constraints
+--- | --- | ---
 RacerId | Number | PK
 
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
