@@ -1,1 +1,2 @@
-Welcome to the MeoRace wiki!
+#Design
+[Pages](Pages)
