@@ -1,3 +1,3 @@
 # Design
-[Pages](Pages)
-[DB Structure](DB Structure)
+* [Pages](Pages)
+* [DB Structure](DB Structure)
