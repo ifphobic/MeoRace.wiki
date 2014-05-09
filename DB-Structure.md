@@ -71,6 +71,14 @@ assingmentFK | Number | FK Assignment
 price | Number |
 startTime | Timestamp | null
 endTime | Timestamp | null
-status | Enum(assigned, started, succes, faild) | 
+status | Enum(assigned, started, success, failed) | 
 
+## RacerAction
+Column | Type | Constraints
+--- | --- | ---
+racerActionId | Number | PK
+racerAssignmentFk | Number | FK RacerAssignment
+actionFk | Number | FK Action
+time | Timestamp | 
+canceledAt | Timestamp | null
 
