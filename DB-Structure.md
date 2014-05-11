@@ -53,7 +53,7 @@ currentPrice | Number | null
 Column | Type | Constraints
 --- | --- | ---
 actionId | Number | PK
-globalPphase | Number | 
+globalPhase | Number | 
 
 ## Station
 Column | Type | Constraints
