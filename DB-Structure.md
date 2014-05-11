@@ -49,20 +49,26 @@ name | Varchar(255) |
 maxDuration | Number | null, [second]
 currentPrice | Number | null
 
-## Action
-Column | Type | Constraints
---- | --- | ---
-actionId | Number | PK
-chekckpointFk | Number | FK Checkpoint
-phase | Number | 
-
 ## Delivery
 Column | Type | Constraints
 --- | --- | ---
-deliverId | Number | PK
-sourceActionFk | Number | FK Action
-targetActionFk | Number | FK Action
-parcelFk | Number | FK Parcel
+actionId | Number | PK
+globalPphase | Number | 
+
+## Station
+Column | Type | Constraints
+--- | --- | ---
+stationId | Number | PK
+deliveryFk | Number | FK Action
+checkpointFk | Number | FK Checkpoint
+parcelFk | Number | FK Parcel, null
+targetCheckpointFk | Number | FK Checkpoint, null
+
+## StationCondition
+Column | Type | Constraints
+--- | --- | ---
+stationId | Number | FK Station
+previousStationIdFk | Number | FK Station
 
 
 ## RacerTask
