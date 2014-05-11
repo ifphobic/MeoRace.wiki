@@ -2,6 +2,7 @@
 
 # Design
 * [Use Cases](Use Cases)
-* [Pages](Pages)
+* [Page Modules](Page Modules)
 * [DB Structure](DB Structure)
+* [Module Interface](Module Interface)
 
