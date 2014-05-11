@@ -80,7 +80,7 @@ status | Enum(assigned, started, success, failed) |
 Column | Type | Constraints
 --- | --- | ---
 racerActionId | Number | PK
-racerAssignmentFk | Number | FK RacerAssignment
+racerTaskFk | Number | FK RacerTask
 actionFk | Number | FK Action
 time | Timestamp | 
 canceledAt | Timestamp | null
