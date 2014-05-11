@@ -52,8 +52,8 @@ currentPrice | Number | null
 ## Delivery
 Column | Type | Constraints
 --- | --- | ---
-actionId | Number | PK
-globalPhase | Number | 
+deliveryId | Number | PK
+taskFk | Number | FK Task
 
 ## Station
 Column | Type | Constraints
@@ -62,6 +62,7 @@ stationId | Number | PK
 deliveryFk | Number | FK Action
 checkpointFk | Number | FK Checkpoint
 parcelFk | Number | FK Parcel, null
+phase | Number | 
 targetCheckpointFk | Number | FK Checkpoint, null
 
 ## StationCondition
@@ -85,9 +86,9 @@ status | Enum(assigned, started, success, failed) |
 ## RacerAction
 Column | Type | Constraints
 --- | --- | ---
-racerActionId | Number | PK
+raceractionId | Number | PK
 racerTaskFk | Number | FK RacerTask
-actionFk | Number | FK Action
+stationFk | Number | FK Station
 time | Timestamp | 
 canceledAt | Timestamp | null
 
