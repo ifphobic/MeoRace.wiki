@@ -41,7 +41,7 @@ parcelId | Number | PK
 name | Varchar(255) |
 description | Varchar(255) |
 
-## Assignment
+## Task
 Column | Type | Constraints
 --- | --- | ---
 assignementId | Number | PK
@@ -65,12 +65,12 @@ targetActionFk | Number | FK Action
 parcelFk | Number | FK Parcel
 
 
-## RacerAssignment
+## RacerTask
 Column | Type | Constraints
 --- | --- | ---
-racerAssignmentId | Number | PK
+racerTaskId | Number | PK
 racerFK | Number | FK
-assingmentFK | Number | FK Assignment
+taskFK | Number | FK Task
 price | Number |
 startTime | Timestamp | null
 endTime | Timestamp | null
