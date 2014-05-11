@@ -61,8 +61,8 @@ Column | Type | Constraints
 stationId | Number | PK
 deliveryFk | Number | FK Action
 checkpointFk | Number | FK Checkpoint
-parcelFk | Number | FK Parcel, null
 phase | Number | 
+parcelFk | Number | FK Parcel, null
 targetCheckpointFk | Number | FK Checkpoint, null
 
 ## StationCondition
