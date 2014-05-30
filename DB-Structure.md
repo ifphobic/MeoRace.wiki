@@ -40,6 +40,7 @@ Column | Type | Constraints
 parcelId | Number | PK
 name | Varchar(255) |
 description | Varchar(255) |
+raceFk | Number | FK
 
 ## Task
 Column | Type | Constraints
