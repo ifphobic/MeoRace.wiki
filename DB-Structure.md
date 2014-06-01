@@ -9,6 +9,15 @@ password | Varchar(80) |
 role | Varchar(80) | 
 raceFk | Number | FK Race
 
+## Session
+ Column | Type | Constraints
+--- | --- | ---
+sessionId | Varchar(42) | PK
+userFk | Number | FK User
+password | Varchar(80) | 
+loginTime | Datetime | 
+lastActive | Datetime |
+
 ## Race
  Column | Type | Constraints
 --- | --- | ---
