@@ -64,7 +64,7 @@ raceFk | Number | FK
 ## Task
 Column | Type | Constraints
 --- | --- | ---
-assignementId | Number | PK
+taskId | Number | PK
 name | Varchar(255) | 
 maxDuration | Number | null, [second]
 currentPrice | Number | null
