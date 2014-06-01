@@ -68,6 +68,7 @@ taskId | Number | PK
 name | Varchar(255) | 
 maxDuration | Number | null, [second]
 currentPrice | Number | null
+raceFk | Number | FK
 
 ## Delivery
 Column | Type | Constraints
