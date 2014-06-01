@@ -1,5 +1,14 @@
 # DB Structure
 
+## User
+ Column | Type | Constraints
+--- | --- | ---
+userId | Number | PK
+user | Varchar(80) | 
+password | Varchar(80) | 
+role | Varchar(80) | 
+raceFk | Number | FK Race
+
 ## Race
  Column | Type | Constraints
 --- | --- | ---
