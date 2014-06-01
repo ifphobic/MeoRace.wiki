@@ -39,6 +39,7 @@ Column | Type | Constraints
 --- | --- | ---
 racerId | Number | PK
 racerNr | Number | 
+raceFk | Number | FK Race
 name | Varchar(255) | 
 city | Varchar(255) |
 country | Varchar(255) |
