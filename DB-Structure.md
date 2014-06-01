@@ -39,11 +39,11 @@ Column | Type | Constraints
 --- | --- | ---
 racerId | Number | PK
 racerNr | Number | 
-raceFk | Number | FK Race
 name | Varchar(255) | 
 city | Varchar(255) |
 country | Varchar(255) |
 email | Varchar(255) |
+raceFk | Number | FK Race
 status | Enum(active|passive)
 
 ## Checkpoint
