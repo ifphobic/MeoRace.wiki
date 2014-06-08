@@ -75,22 +75,15 @@ Column | Type | Constraints
 --- | --- | ---
 deliveryId | Number | PK
 taskFk | Number | FK Task
+parcelFk | Number | FK Parcel
+pickupFk | Number | FK Checkpoint
+dropoffFK | Number | FK Checkpoint
 
-## Station
+## Condition
 Column | Type | Constraints
 --- | --- | ---
-stationId | Number | PK
-deliveryFk | Number | FK Action
-checkpointFk | Number | FK Checkpoint
-phase | Number | 
-parcelFk | Number | FK Parcel, null
-targetCheckpointFk | Number | FK Checkpoint, null
-
-## StationCondition
-Column | Type | Constraints
---- | --- | ---
-stationId | Number | FK Station
-previousStationIdFk | Number | FK Station
+deliveryFk | Number | FK Delivery
+previousDeliveryFk | Number | FK Delivery
 
 
 ## RacerTask
