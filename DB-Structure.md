@@ -75,7 +75,7 @@ Column | Type | Constraints
 --- | --- | ---
 deliveryId | Number | PK
 taskFk | Number | FK Task
-parcelFk | Number | FK Parcel
+parcelFk | Number | FK Parcel, null
 pickupFk | Number | FK Checkpoint
 dropoffFK | Number | FK Checkpoint
 
