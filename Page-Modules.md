@@ -1,9 +1,11 @@
 # Page Modules
 
 ## Race
-* show races (menu: admin)
-  * create / edit race
-  * choose race
+(role: admin)
+* show and select from active races 
+* create new race
+* edit active races (start/stop, archive stopped race, select modules, edit module parameter)
+* list of archived races
 
 ## Parcel
 * show parcels (menu: admin)
