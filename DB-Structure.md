@@ -79,7 +79,7 @@ parcelFk | Number | FK Parcel, null
 pickupFk | Number | FK Checkpoint
 dropoffFK | Number | FK Checkpoint
 
-## Condition
+## DeliveryCondition
 Column | Type | Constraints
 --- | --- | ---
 deliveryFk | Number | FK Delivery
