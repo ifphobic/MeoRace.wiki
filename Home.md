@@ -1,10 +1,17 @@
 * [ToDo](ToDo)
 
-# Design
+## 01_Requirements
 * [Use Cases](Use Cases)
+* [Task editor](Task editor)
+
+## 02_Specification
+* [Screenmap](Screenmap)
 * [Page Modules](Page Modules)
-* [DB Structure](DB Structure)
 * [Module Interface](Module Interface)
+
+## 03_Implementation
+* [DB Structure](DB Structure)
+
 
 # Glossar
 * Race = A racing session with start and end time
