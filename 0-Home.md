@@ -1,16 +1,16 @@
-* [0 ToDo](ToDo)
+* [ToDo](0 ToDo)
 
 ## 1 Requirements
-* [1 Use Cases](Use Cases)
-* [1 Task editor](Task editor)
+* [Use Cases](1 Use Cases)
+* [Task editor](1 Task editor)
 
 ## 2 Specification
-* [2 Screenmap](Screenmap)
-* [2 Page Modules](Page Modules)
-* [2 Module Interface](Module Interface)
+* [Screenmap](2 Screenmap)
+* [Page Modules](2 Page Modules)
+* [Module Interface](2 Module Interface)
 
 ## 3 Implementation
-* [3 DB Structure](DB Structure)
+* [DB Structure](3 DB Structure)
 
 
 # Glossar
