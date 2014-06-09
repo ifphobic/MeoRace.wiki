@@ -16,8 +16,9 @@
 # Glossar
 * Race = A racing session with start and end time
 * Racer =  A somewhat competitive participant in the race
-* Station/Customer = Manned, accepts or declines actions or series of actions and tasks
-* Dispo = Manned, assigns task to racers (manually or randomly/monopoly-style)
+* Station/Customer = Manned or not, where racers conduct the possible actions, not necessary with race-login and access
+* Checkpoint = Station where racers can get accepts or declines of previous actions (possibly from other stations without access)
+* Dispo = Special station which assigns task to racers (manually or randomly/monopoly-style), further actions like pickup or drop not necessary
 * Task = Collection of actions a racer needs to do, may have time constraints and a value/prize
 * Action = A point the racer has to reach and then do something
 * Marshal = The host of the race, does set up everything
