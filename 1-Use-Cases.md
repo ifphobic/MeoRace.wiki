@@ -1,10 +1,12 @@
 # Use Cases
 
-## Setup Race (role: master-admin)
+## Setup Race
+role: master-admin
 * create race
 * create or assign race-admin role login
 
-## Configure Race (role: race-admin)
+## Configure Race
+role: race-admin
 * manage race (including module selection and parameters)
 * manage checkpoints (logins and roles: customer, dispo)
 * manage racer
