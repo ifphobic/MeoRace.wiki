@@ -11,4 +11,4 @@ pickup and drop can be specific (parcel) or just something (no specific parcel a
 
 actions are ordered and can be rearranged. same level actions are possible (like pickup X at A, drop Y at A and pickup Z at B). each level needs to be completed before actions from the next one can be started.
 
-![](www.meobasel.ch/rsw/github_files/140609_taskeditor.JPG)
+![](http://www.meobasel.ch/rsw/github_files/140609_taskeditor.JPG)
