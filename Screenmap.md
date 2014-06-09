@@ -1,0 +1,1 @@
+![](http://www.meobasel.ch/rsw/github_files/140608_screenmap.jpeg)
