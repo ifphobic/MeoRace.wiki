@@ -1,28 +1,29 @@
 # Use Cases
 
-## Configure Race
-* manage race
-* manage checkpoint
+## Setup Race (role: master-admin)
+* create race
+* create or assign race-admin role login
+
+## Configure Race (role: race-admin)
+* manage race (including module selection and parameters)
+* manage checkpoints (logins and roles: customer, dispo)
+* manage racer
+* manage stations
 * manage parcel
 * manage task
-  * manage delivery
-    * manage station
-* manage racer
-
-
 
 ## Race
-* assign task
+* task dispatch (role: dispo)
   * show tasks
     * update task value
-  * choose task
+  * assign task
   
-* show tasks of one racer
+* show tasks of one racer (role: all)
 
-* racer at checkpoint
+* racer at checkpoint (role: customer and dispo)
   * enter racer id
   * show racer name and possible actions
-  * choose actions
+  * conclude actions
   * cancel action
 
 ## Ranking
