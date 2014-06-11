@@ -82,6 +82,7 @@ dropoffFK | Number | FK Checkpoint
 ## DeliveryCondition
 Column | Type | Constraints
 --- | --- | ---
+deliveryConditionId | Number | PK
 deliveryFk | Number | FK Delivery
 previousDeliveryFk | Number | FK Delivery
 
