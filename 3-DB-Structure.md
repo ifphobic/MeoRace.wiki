@@ -112,6 +112,7 @@ Column | Type | Constraints
 racerTaskId | Number | PK
 racerFk | Number | FK Racer
 taskFk | Number | FK Task
+pice | Number
 startTime | DateTime |
 endTime | DateTime |
 
