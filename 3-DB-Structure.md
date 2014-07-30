@@ -107,3 +107,12 @@ stationFk | Number | FK Station
 time | Timestamp | 
 canceledAt | Timestamp | null
 
+## StockExchangeDispatch
+Column | Type | Constraints
+--- | --- | ---
+taskFk | Number | FK Task
+raceFk | Number | FK Race
+price | Double |
+counter | Number |
+
+
