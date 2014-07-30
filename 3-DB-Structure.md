@@ -120,8 +120,8 @@ endTime | DateTime | null
 Column | Type | Constraints
 --- | --- | ---
 racerDeliveryId | Number | PK
-deliveryFk | Number | FK Delivery
 racerTaskFk | Number | FK RacerTask
+deliveryFk | Number | FK Delivery
 pickupTime | DateTime | null
 dopoffTime | DateTime | null
 
