@@ -113,16 +113,16 @@ racerTaskId | Number | PK
 racerFk | Number | FK Racer
 taskFk | Number | FK Task
 pice | Number
-startTime | DateTime |
-endTime | DateTime |
+startTime | DateTime | null
+endTime | DateTime | null
 
 ## RacerDelivery
 Column | Type | Constraints
 --- | --- | ---
 racerDeliveryId | Number | PK
 racerTask | Number | FK RacerTask
-pickupTime | DateTime |
-dopoffTime | DateTime |
+pickupTime | DateTime | null
+dopoffTime | DateTime | null
 
 
 
