@@ -8,6 +8,8 @@ user | Varchar(80) |
 password | Varchar(80) | 
 role | Varchar(80) | 
 raceFk | Number | FK Race
+checkpointFk | Number | FK Checkpoint
+
 
 ## Session
  Column | Type | Constraints
