@@ -121,7 +121,7 @@ Column | Type | Constraints
 --- | --- | ---
 racerDeliveryId | Number | PK
 deliveryFk | Number | FK Delivery
-racerTask | Number | FK RacerTask
+racerTaskFk | Number | FK RacerTask
 pickupTime | DateTime | null
 dopoffTime | DateTime | null
 
