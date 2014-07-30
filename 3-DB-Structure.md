@@ -25,15 +25,6 @@ raceId | Number | PK
 name | Varchar(255) | 
 status | Enum(open, closed)
 
-## Modules (???)
- Column | Type | Constraints
---- | --- | ---
-raceFk | Number | FK Race
-module | Varchar(255)
-order | Number | 
-type | Enum(page)
-
-
 ## Racer
 Column | Type | Constraints
 --- | --- | ---
@@ -114,5 +105,23 @@ taskFk | Number | FK Task
 raceFk | Number | FK Race
 price | Double |
 counter | Number |
+
+## RacerTask
+Column | Type | Constraints
+--- | --- | ---
+racerTaskId | Number | PK
+racerFk | Number | FK Racer
+taskFk | Number | FK Task
+startTime | DateTime |
+endTime | DateTime |
+
+## RacerDelivery
+Column | Type | Constraints
+--- | --- | ---
+racerDeliveryId | Number | PK
+racerTask | Number | FK RacerTask
+pickupTime | DateTime |
+dopoffTime | DateTime |
+
 
 
