@@ -7,6 +7,3 @@
 * Demo-Race Klon oder Demo Racer ohne Start-End constraints... Ziel: Beispiel für Checkpoint Leute
 * Rangliste (???)
 * Live-ticker (???)
-
-## Framework
-* Session Timeout
