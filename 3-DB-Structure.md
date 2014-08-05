@@ -60,7 +60,8 @@ Column | Type | Constraints
 taskId | Number | PK
 name | Varchar(255) | 
 maxDuration | Number | null, [second]
-currentPrice | Number | null
+price | Number | null
+description | Varchar(255) |
 raceFk | Number | FK
 
 ## Delivery
@@ -78,7 +79,6 @@ Column | Type | Constraints
 deliveryConditionId | Number | PK
 deliveryFk | Number | FK Delivery
 previousDeliveryFk | Number | FK Delivery
-
 
 ## RacerTask
 Column | Type | Constraints
@@ -100,24 +100,6 @@ stationFk | Number | FK Station
 time | Timestamp | 
 canceledAt | Timestamp | null
 
-## StockExchangeDispatch
-Column | Type | Constraints
---- | --- | ---
-taskFk | Number | FK Task
-raceFk | Number | FK Race
-price | Double |
-counter | Number |
-
-## RacerTask
-Column | Type | Constraints
---- | --- | ---
-racerTaskId | Number | PK
-racerFk | Number | FK Racer
-taskFk | Number | FK Task
-pice | Number
-startTime | DateTime | null
-endTime | DateTime | null
-
 ## RacerDelivery
 Column | Type | Constraints
 --- | --- | ---
@@ -125,7 +107,15 @@ racerDeliveryId | Number | PK
 racerTaskFk | Number | FK RacerTask
 deliveryFk | Number | FK Delivery
 pickupTime | DateTime | null
-dopoffTime | DateTime | null
+dropoffTime | DateTime | null
+
+## StockExchangeDispatch
+Column | Type | Constraints
+--- | --- | ---
+taskFk | Number | FK Task
+raceFk | Number | FK Race
+price | Double |
+counter | Number |
 
 
 
