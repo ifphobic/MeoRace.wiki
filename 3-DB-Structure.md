@@ -63,6 +63,8 @@ maxDuration | Number | null, [second]
 price | Number | null
 description | Varchar(255) |
 raceFk | Number | FK
+checkpointFk | Number | FK
+fixPrice | Boolean | 
 
 ## Delivery
 Column | Type | Constraints
