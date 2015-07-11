@@ -63,7 +63,7 @@ maxDuration | Number | null, [second]
 price | Number | null
 description | Varchar(255) |
 raceFk | Number | FK
-checkpointFk | Number | FK
+checkpointFk | Number | FK, null
 fixPrice | Boolean | 
 
 ## Delivery
