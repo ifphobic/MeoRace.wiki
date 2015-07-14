@@ -62,8 +62,8 @@ name | Varchar(255) |
 maxDuration | Number | null, [second]
 price | Number | null
 description | Varchar(255) |
-raceFk | Number | FK
-dispatchCheckpointFk | Number | FK, null
+raceFk | Number | FK Race
+dispatchCheckpointFk | Number | FK Checkpoint, null
 fixPrice | Boolean | 
 
 ## Delivery
@@ -111,13 +111,12 @@ deliveryFk | Number | FK Delivery
 pickupTime | DateTime | null
 dropoffTime | DateTime | null
 
-## StockExchangeDispatch
+## UserRace
 Column | Type | Constraints
 --- | --- | ---
-taskFk | Number | FK Task
+userRaceId | Number | PK
+userFk | Number | FK User
 raceFk | Number | FK Race
-price | Double |
-counter | Number |
 
 
 
